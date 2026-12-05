@@ -1,0 +1,39 @@
+name: Feature request
+description: Suggest something we should do.
+type: Feature
+labels: ["enhancement", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check the [roadmap](https://tachyoncms.com/roadmap) first, because it may already be planned. Open-ended ideas fit better in [Discussions](https://github.com/tachyon-cms/tachyoncms/discussions).
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: The problem or the job, not the solution yet. Who hits this, and how often?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What should it do?
+      description: How you picture it working. Rough is fine.
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: What do you do today instead?
+      description: Workarounds, or how another tool handles it.
+  - type: textarea
+    id: done-when
+    attributes:
+      label: How would you know it works?
+      description: What you'd do to check it, once it's built.
+  - type: checkboxes
+    id: contribute
+    attributes:
+      label: Contributing
+      options:
+        - label: I'd be willing to open a pull request for this.

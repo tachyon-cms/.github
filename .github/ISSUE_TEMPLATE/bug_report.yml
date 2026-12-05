@@ -1,0 +1,46 @@
+name: Bug report
+description: Something doesn't work the way the docs or README say it should.
+type: Bug
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. Found a security problem? Please don't file it here. See the [security policy](https://github.com/tachyon-cms/.github/blob/main/SECURITY.md).
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      description: The release you ran, or the commit you built.
+      placeholder: v0.4.0, or main @ a1b2c3d
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Where you ran it
+      description: Your OS and browser, or however else you were running it.
+      placeholder: macOS 26, Safari 26
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: Include the full error if there was one.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected to happen
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: The smallest set of steps that shows the problem. Remove any secrets first.
+    validations:
+      required: true

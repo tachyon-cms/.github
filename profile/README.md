@@ -11,6 +11,7 @@
   <a href="https://tachyoncms.com/blog">Blog</a> ·
   <a href="https://tachyoncms.com/roadmap">Roadmap</a> ·
   <a href="https://x.com/gotachyoncms">X</a> ·
+  <a href="https://www.youtube.com/@TachyonCMS">YouTube</a> ·
   <a href="https://github.com/tachyon-cms/tachyoncms/discussions">Discussions</a>
 </p>
 
